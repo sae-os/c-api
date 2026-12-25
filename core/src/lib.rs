@@ -39,6 +39,7 @@ pub const ALLOWED_HEADERS: &[&str] = &[
     "paths.h",
     "poll.h",
     "sys/ioctl.h",
+    "sys/klog.h",
     "sys/mman.h",
     "sys/epoll.h",
     "sys/timerfd.h",
