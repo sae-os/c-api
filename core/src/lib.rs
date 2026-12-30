@@ -46,6 +46,7 @@ pub const ALLOWED_HEADERS: &[&str] = &[
     "sys/timerfd.h",
     "sys/eventfd.h",
     "sys/signalfd.h",
+    "sys/fcntl.h",
     "sys/file.h",
     "saeos/abi.h",
     "saeos/display.h",
