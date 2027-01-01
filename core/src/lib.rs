@@ -837,6 +837,7 @@ fn map_named_type(ident: &str) -> Option<&'static str> {
         "LldivResult" => "lldiv_t",
         "Sigaction" => "struct sigaction",
         "Siginfo" => "siginfo_t",
+        "SignalStack" => "stack_t",
         "Passwd" => "struct passwd",
         "Group" => "struct group",
         "Utimbuf" => "struct utimbuf",
