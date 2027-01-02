@@ -739,7 +739,8 @@ pub fn render_type_with_decl(ty: &Type, is_const_here: bool, decl: &str) -> Resu
     }
 }
 
-fn map_named_type(ident: &str) -> Option<&'static str> {
+/// The C spelling of a type that a declaration may name.
+pub fn map_named_type(ident: &str) -> Option<&'static str> {
     Some(match ident {
         "pthread_t" => "pthread_t",
         "pthread_key_t" => "pthread_key_t",
